@@ -99,10 +99,8 @@ public class telaIdade extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnCalcActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCalcActionPerformed
-
-        int an = (int)txtAN.getValue() ;
-        int calc = 2026 - an;
-        lblIdade.setText(Integer.toString(calc));
+      
+        
     }//GEN-LAST:event_btnCalcActionPerformed
 
     /**
